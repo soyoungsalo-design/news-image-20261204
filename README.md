@@ -23,7 +23,7 @@ The headlines were checked against the day's published news before the image was
 
 ## How it works
 
-`main.ts` (Node 22, no dependencies) copies `frontpage.png` — the 1024×1024 PNG held in this repo, 842,417 bytes — to `/output/entry.png`. No network, no clock, no randomness: run it twice and the bytes are identical.
+`main.ts` (Node 22, no dependencies) copies `frontpage.png` — the 1024×1024 PNG held in this repo, 852,035 bytes — to `/output/entry.png`. No network, no clock, no randomness: run it twice and the bytes are identical.
 
 ```
 MAKEFUN_OUTPUT_DIR=/tmp/out node main.ts   # writes /tmp/out/entry.png
